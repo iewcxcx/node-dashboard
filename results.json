@@ -1,62 +1,14 @@
 {
-  "updated_at": "2026-12-14 16:30 北京时间",
+  "updated_at": "2026-12-15 14:06 北京时间",
   "total": 83,
   "online": 71,
   "offline": 12,
   "nodes": [
     {
-      "name": "🇺🇸美国02 | 合适下载使用-0.01倍",
+      "name": "🇺🇸美国03 | 合适下载使用-0.01倍",
       "proto": "vless",
       "source": "机场2",
-      "latency_ms": 9.0,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇸🇬新加坡02-0.1倍 | 电信联通推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 9.8,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇺🇸美国04 | 合适下载使用-0.01倍",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 10.7,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇬🇧英国•电信01",
-      "proto": "vless",
-      "source": "机场1",
-      "latency_ms": 12.3,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇸🇬新加坡03-0.1倍 | 电信联通推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 12.9,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇰🇷韩国•电信01",
-      "proto": "vless",
-      "source": "机场1",
-      "latency_ms": 13.8,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇨🇳台湾•电信01",
-      "proto": "vless",
-      "source": "机场1",
-      "latency_ms": 13.9,
+      "latency_ms": 7.2,
       "online": true,
       "loss": 0
     },
@@ -64,12 +16,116 @@
       "name": "🇺🇸美国05 | 合适下载使用-0.01倍",
       "proto": "vless",
       "source": "机场2",
-      "latency_ms": 14.1,
+      "latency_ms": 7.2,
       "online": true,
       "loss": 0
     },
     {
-      "name": "🇯🇵日本东京04-0.1倍 | 电信联通推荐",
+      "name": "🇯🇵日本东京03-0.1倍 | 电信联通推荐",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 7.5,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇺🇸美国04 | 合适下载使用-0.01倍",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 7.5,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇰🇷韩国•电信01",
+      "proto": "vless",
+      "source": "机场1",
+      "latency_ms": 7.6,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇬🇧英国•电信01",
+      "proto": "vless",
+      "source": "机场1",
+      "latency_ms": 7.6,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇺🇸美国•电信01",
+      "proto": "vless",
+      "source": "机场1",
+      "latency_ms": 7.7,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇯🇵日本东京05-0.1倍 | 电信联通推荐",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 7.7,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇩🇪德国•电信01",
+      "proto": "vless",
+      "source": "机场1",
+      "latency_ms": 7.9,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇭🇰香港•电信01",
+      "proto": "vless",
+      "source": "机场1",
+      "latency_ms": 8.0,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇨🇳台湾•电信01",
+      "proto": "vless",
+      "source": "机场1",
+      "latency_ms": 8.2,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇺🇸美国02 | 合适下载使用-0.01倍",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 8.4,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇺🇸美国01 | 合适下载使用-0.01倍",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 8.8,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇺🇸美国圣何塞07-0.1倍",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 10.2,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇺🇸美国圣何塞06-0.1倍",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 11.5,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇺🇸美国圣何塞04-0.1倍",
       "proto": "vless",
       "source": "机场2",
       "latency_ms": 14.3,
@@ -80,23 +136,7 @@
       "name": "🇺🇸美国洛杉矶08-0.1倍",
       "proto": "vless",
       "source": "机场2",
-      "latency_ms": 15.1,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇩🇪德国•电信01",
-      "proto": "vless",
-      "source": "机场1",
-      "latency_ms": 15.9,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇭🇰香港•电信02",
-      "proto": "vless",
-      "source": "机场1",
-      "latency_ms": 17.9,
+      "latency_ms": 17.1,
       "online": true,
       "loss": 0
     },
@@ -104,47 +144,7 @@
       "name": "🇺🇸美国圣何塞05-0.1倍",
       "proto": "vless",
       "source": "机场2",
-      "latency_ms": 18.1,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇺🇸美国圣何塞06-0.1倍",
-      "proto": "vless",
-      "source": "机场2",
       "latency_ms": 20.1,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇺🇸美国圣何塞03-0.1倍",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 20.3,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇺🇸美国圣何塞02-0.1倍",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 25.0,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇸🇬新加坡04-0.1倍 | 电信联通推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 25.8,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇺🇸美国01 | 合适下载使用-0.01倍",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 26.5,
       "online": true,
       "loss": 0
     },
@@ -152,20 +152,44 @@
       "name": "🇯🇵日本东京01-0.1倍 | 电信联通推荐",
       "proto": "vless",
       "source": "机场2",
-      "latency_ms": 29.0,
+      "latency_ms": 24.0,
       "online": true,
       "loss": 0
     },
     {
-      "name": "🇺🇸美国圣何塞07-0.1倍",
+      "name": "🇺🇸美国圣何塞02-0.1倍",
       "proto": "vless",
       "source": "机场2",
-      "latency_ms": 30.5,
+      "latency_ms": 24.4,
       "online": true,
       "loss": 0
     },
     {
-      "name": "🇺🇸美国圣何塞04-0.1倍",
+      "name": "🇺🇸美国圣何塞03-0.1倍",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 25.2,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇸🇬新加坡03-0.1倍 | 电信联通推荐",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 26.7,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇸🇬新加坡02-0.1倍 | 电信联通推荐",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 31.0,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇸🇬新加坡04-0.1倍 | 电信联通推荐",
       "proto": "vless",
       "source": "机场2",
       "latency_ms": 31.8,
@@ -173,58 +197,18 @@
       "loss": 0
     },
     {
-      "name": "🇸🇬新加坡05-0.1倍 | 电信联通推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 37.9,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇯🇵日本东京02-0.1倍 | 电信联通推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 39.5,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇺🇸美国圣何塞01-0.1倍",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 42.4,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇺🇸美国03 | 合适下载使用-0.01倍",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 48.1,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇯🇵日本东京03-0.1倍 | 电信联通推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 50.1,
-      "online": true,
-      "loss": 0
-    },
-    {
       "name": "🇸🇬新加坡01-0.1倍 | 电信联通推荐",
       "proto": "vless",
       "source": "机场2",
-      "latency_ms": 51.0,
+      "latency_ms": 36.6,
       "online": true,
       "loss": 0
     },
     {
-      "name": "🇯🇵日本东京05-0.1倍 | 电信联通推荐",
+      "name": "🇯🇵日本东京04-0.1倍 | 电信联通推荐",
       "proto": "vless",
       "source": "机场2",
-      "latency_ms": 52.9,
+      "latency_ms": 37.2,
       "online": true,
       "loss": 0
     },
@@ -232,7 +216,7 @@
       "name": "🇺🇸美国洛杉矶08 | 三网推荐",
       "proto": "vless",
       "source": "机场2",
-      "latency_ms": 60.4,
+      "latency_ms": 37.8,
       "online": true,
       "loss": 0
     },
@@ -240,71 +224,23 @@
       "name": "🇺🇸美国•移联01",
       "proto": "vless",
       "source": "机场1",
-      "latency_ms": 61.3,
+      "latency_ms": 38.6,
       "online": true,
       "loss": 0
     },
     {
-      "name": "🇺🇸美国圣何塞03 | 三网推荐",
+      "name": "🇸🇬新加坡05-0.1倍 | 电信联通推荐",
       "proto": "vless",
       "source": "机场2",
-      "latency_ms": 66.6,
+      "latency_ms": 38.6,
       "online": true,
       "loss": 0
     },
     {
-      "name": "🇺🇸美国圣何塞04 | 三网推荐",
+      "name": "🇯🇵日本东京02-0.1倍 | 电信联通推荐",
       "proto": "vless",
       "source": "机场2",
-      "latency_ms": 78.3,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇬🇧英国•移联01",
-      "proto": "vless",
-      "source": "机场1",
-      "latency_ms": 84.1,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇺🇸美国圣何塞05 | 三网推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 86.0,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇺🇸美国圣何塞06 | 三网推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 86.9,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇺🇸美国圣何塞01 | 三网推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 88.4,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇺🇸美国圣何塞07 | 三网推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 89.6,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇩🇪德国•移联01",
-      "proto": "vless",
-      "source": "机场1",
-      "latency_ms": 91.8,
+      "latency_ms": 44.9,
       "online": true,
       "loss": 0
     },
@@ -312,87 +248,79 @@
       "name": "🇺🇸美国圣何塞02 | 三网推荐",
       "proto": "vless",
       "source": "机场2",
-      "latency_ms": 96.7,
+      "latency_ms": 46.0,
       "online": true,
       "loss": 0
     },
     {
-      "name": "🇯🇵日本•电信02",
+      "name": "🇺🇸美国圣何塞01 | 三网推荐",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 46.1,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇺🇸美国圣何塞04 | 三网推荐",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 46.2,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇺🇸美国圣何塞03 | 三网推荐",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 47.1,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇺🇸美国圣何塞06 | 三网推荐",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 51.1,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇺🇸美国圣何塞05 | 三网推荐",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 51.4,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇺🇸美国圣何塞07 | 三网推荐",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 51.4,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇺🇸美国圣何塞01-0.1倍",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 77.8,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇬🇧英国•移联01",
       "proto": "vless",
       "source": "机场1",
-      "latency_ms": 133.1,
+      "latency_ms": 106.1,
       "online": true,
       "loss": 0
     },
     {
-      "name": "🇯🇵AWS日本03 | 电信移动联通推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 153.5,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇯🇵AWS日本04 | 电信移动联通推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 154.1,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇯🇵AWS日本08 | 电信移动联通推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 154.2,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇯🇵AWS日本09 | 电信移动联通推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 154.5,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇯🇵AWS日本01 | 电信移动联通推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 155.1,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇯🇵AWS日本05 | 电信移动联通推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 157.0,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇯🇵日本•移联01",
+      "name": "🇩🇪德国•移联01",
       "proto": "vless",
       "source": "机场1",
-      "latency_ms": 157.1,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇯🇵AWS日本07 | 电信移动联通推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 157.1,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇯🇵AWS日本10 | 电信移动联通推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 157.1,
+      "latency_ms": 116.3,
       "online": true,
       "loss": 0
     },
@@ -400,15 +328,47 @@
       "name": "🇯🇵AWS日本06 | 电信移动联通推荐",
       "proto": "vless",
       "source": "机场2",
-      "latency_ms": 159.3,
+      "latency_ms": 135.1,
       "online": true,
       "loss": 0
     },
     {
-      "name": "🇯🇵日本•移联02",
+      "name": "🇯🇵AWS日本04 | 电信移动联通推荐",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 135.4,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇯🇵日本•移联01",
       "proto": "vless",
       "source": "机场1",
-      "latency_ms": 159.6,
+      "latency_ms": 135.6,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇯🇵AWS日本01 | 电信移动联通推荐",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 135.6,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇯🇵AWS日本09 | 电信移动联通推荐",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 136.1,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇯🇵AWS日本08 | 电信移动联通推荐",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 136.2,
       "online": true,
       "loss": 0
     },
@@ -416,23 +376,39 @@
       "name": "🇯🇵AWS日本02 | 电信移动联通推荐",
       "proto": "vless",
       "source": "机场2",
-      "latency_ms": 159.9,
+      "latency_ms": 136.8,
       "online": true,
       "loss": 0
     },
     {
-      "name": "🇨🇳台湾•移联01",
+      "name": "🇯🇵日本•移联02",
       "proto": "vless",
       "source": "机场1",
-      "latency_ms": 183.4,
+      "latency_ms": 137.0,
       "online": true,
       "loss": 0
     },
     {
-      "name": "🇯🇵日本•电信01",
+      "name": "🇯🇵AWS日本03 | 电信移动联通推荐",
       "proto": "vless",
-      "source": "机场1",
-      "latency_ms": 185.3,
+      "source": "机场2",
+      "latency_ms": 137.8,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇯🇵AWS日本05 | 电信移动联通推荐",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 137.9,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇯🇵AWS日本07 | 电信移动联通推荐",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 138.5,
       "online": true,
       "loss": 0
     },
@@ -440,15 +416,39 @@
       "name": "🇰🇷韩国•移联01",
       "proto": "vless",
       "source": "机场1",
-      "latency_ms": 185.8,
+      "latency_ms": 163.8,
       "online": true,
       "loss": 0
     },
     {
-      "name": "🇭🇰香港•移联01",
+      "name": "🇯🇵日本•电信02",
       "proto": "vless",
       "source": "机场1",
-      "latency_ms": 208.6,
+      "latency_ms": 164.0,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇭🇰香港•电信02",
+      "proto": "vless",
+      "source": "机场1",
+      "latency_ms": 166.0,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇨🇳台湾•移联01",
+      "proto": "vless",
+      "source": "机场1",
+      "latency_ms": 167.1,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇯🇵AWS日本10 | 电信移动联通推荐",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 170.6,
       "online": true,
       "loss": 0
     },
@@ -456,71 +456,15 @@
       "name": "🇭🇰香港•移联02",
       "proto": "vless",
       "source": "机场1",
-      "latency_ms": 213.4,
+      "latency_ms": 180.0,
       "online": true,
       "loss": 0
     },
     {
-      "name": "🇹🇼台湾2 | 避免晚高峰使用",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 217.4,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇸🇬AWS新加坡02 | 电信移动联通推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 220.8,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇸🇬AWS新加坡05 | 电信移动联通推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 221.3,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇸🇬新加坡•移联02",
+      "name": "🇭🇰香港•移联01",
       "proto": "vless",
       "source": "机场1",
-      "latency_ms": 221.4,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇸🇬AWS新加坡04 | 电信移动联通推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 222.7,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇸🇬新加坡•移联01",
-      "proto": "vless",
-      "source": "机场1",
-      "latency_ms": 224.6,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇸🇬AWS新加坡01 | 电信移动联通推荐",
-      "proto": "vless",
-      "source": "机场2",
-      "latency_ms": 225.2,
-      "online": true,
-      "loss": 0
-    },
-    {
-      "name": "🇸🇬新加坡•电信02",
-      "proto": "vless",
-      "source": "机场1",
-      "latency_ms": 226.7,
+      "latency_ms": 185.5,
       "online": true,
       "loss": 0
     },
@@ -528,15 +472,31 @@
       "name": "🇹🇼台湾 | 避免晚高峰使用",
       "proto": "vless",
       "source": "机场2",
-      "latency_ms": 231.3,
+      "latency_ms": 193.3,
       "online": true,
       "loss": 0
     },
     {
-      "name": "🇹🇼台湾3 | 避免晚高峰使用",
+      "name": "🇹🇼台湾2 | 避免晚高峰使用",
       "proto": "vless",
       "source": "机场2",
-      "latency_ms": 244.2,
+      "latency_ms": 193.8,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇸🇬AWS新加坡04 | 电信移动联通推荐",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 199.9,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇸🇬AWS新加坡01 | 电信移动联通推荐",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 200.2,
       "online": true,
       "loss": 0
     },
@@ -544,23 +504,47 @@
       "name": "🇸🇬AWS新加坡03 | 电信移动联通推荐",
       "proto": "vless",
       "source": "机场2",
-      "latency_ms": 264.9,
+      "latency_ms": 201.1,
       "online": true,
       "loss": 0
     },
     {
-      "name": "🇺🇸美国•电信01",
+      "name": "🇸🇬新加坡•移联02",
       "proto": "vless",
       "source": "机场1",
-      "latency_ms": 268.3,
+      "latency_ms": 203.0,
       "online": true,
       "loss": 0
     },
     {
-      "name": "🇭🇰香港•电信01",
+      "name": "🇸🇬AWS新加坡05 | 电信移动联通推荐",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 203.9,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇸🇬新加坡•移联01",
       "proto": "vless",
       "source": "机场1",
-      "latency_ms": 291.5,
+      "latency_ms": 209.5,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇹🇼台湾3 | 避免晚高峰使用",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 258.1,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇯🇵日本•电信01",
+      "proto": "vless",
+      "source": "机场1",
+      "latency_ms": 280.1,
       "online": true,
       "loss": 0
     },
@@ -568,7 +552,23 @@
       "name": "🇸🇬新加坡•电信01",
       "proto": "vless",
       "source": "机场1",
-      "latency_ms": 362.8,
+      "latency_ms": 417.6,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇸🇬新加坡•电信02",
+      "proto": "vless",
+      "source": "机场1",
+      "latency_ms": 459.8,
+      "online": true,
+      "loss": 0
+    },
+    {
+      "name": "🇸🇬AWS新加坡02 | 电信移动联通推荐",
+      "proto": "vless",
+      "source": "机场2",
+      "latency_ms": 1215.7,
       "online": true,
       "loss": 0
     },
